@@ -279,3 +279,78 @@ img#logo {
     font-size: 14px;
     margin: auto;
 }
+/* For tablets (max-width: 992px) */
+@media (max-width: 992px) {
+    .resume-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .nav {
+        gap: 25px;
+    }
+
+    .profile {
+        width: 150px;
+        height: 150px;
+    }
+
+    .left h2 {
+        font-size: 26px;
+    }
+}
+
+/* For mobile devices (max-width: 576px) */
+@media (max-width: 576px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    img#logo {
+        margin-right: 0;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .resume-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .profile {
+        width: 120px;
+        height: 120px;
+    }
+
+    .typing-text {
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .section h3 {
+        font-size: 20px;
+    }
+
+    .tags span {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
