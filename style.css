@@ -1,0 +1,144 @@
+/* .edu{
+    margin: auto;
+    margin-top: 40px;
+    
+    
+}
+
+
+
+.list-group-item{
+    width: 600px;
+    box-shadow: 0px 5px 10px black;
+    padding: 15px;
+}
+
+h2{
+    text-align: center;
+}
+
+#pro{
+    width: 150px;
+    height: 150px;
+} */
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: #212529 !important;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: #f8f9fa !important;
+}
+
+.nav-link {
+  color: #f8f9fa !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* About Section */
+#about {
+  background: #fff;
+  padding: 60px 20px;
+}
+
+#about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+#about img {
+  width: 150px;
+  height: 150px;
+  margin: 20px 0;
+  border-radius: 50%;
+  border: 3px solid #343a40;
+}
+
+/* Projects Section */
+#projects {
+  background: #f1f1f1;
+  padding: 60px 20px;
+}
+
+#projects h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.card {
+  margin-bottom: 20px;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Skills Section */
+h2 {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-weight: bold;
+}
+
+.card-group .card {
+  margin: 10px;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card-group img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Contact Section */
+#contact {
+  background: #fff;
+  padding: 60px 20px;
+}
+
+#contact h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+#contact p {
+  font-size: 1.1rem;
+  margin: 5px 0;
+}
+
+/* Footer */
+footer {
+  background: #212529;
+  color: #f8f9fa;
+  padding: 15px;
+  font-size: 0.9rem;
+}
